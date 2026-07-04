@@ -1,0 +1,33 @@
+"""            drinks
+             /        \
+          hot         cold
+         /   \         /  \
+       tea  coffee  cola  fanta
+       
+"""
+class Node:
+    def __init__(self,value):
+        self.value=value
+        self.left=None
+        self.right=None
+
+drinks=Node("drinks")
+hot=Node("hot")
+cold=Node("cold")
+tea=Node("tea")
+coffee=Node("coffee")
+cola=Node("cola")
+fanta=Node("fanta")
+
+
+hot.left=tea
+hot.right=coffee
+
+cold.left=cola
+cold.right=fanta
+
+drinks.left=hot
+drinks.right=cold
+
+print(drinks.left)
+print(drinks.right.left.left.value)

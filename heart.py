@@ -1,0 +1,26 @@
+import turtle
+
+screen = turtle.Screen()
+screen.bgcolor("black")
+screen.setup(width=800, height=800)
+
+heart = turtle.Turtle()
+heart.speed(0)
+heart.hideturtle()
+heart.color("red")
+heart.fillcolor("red")
+heart.penup()
+heart.goto(0, -180)
+heart.showturtle()
+heart.pendown()
+heart.begin_fill()
+heart.left(140)
+heart.forward(224)
+heart.circle(-112, 200)
+heart.setheading(320)
+heart.circle(-112, 200)
+heart.forward(224)
+heart.end_fill()
+heart.hideturtle()
+
+screen.mainloop()
